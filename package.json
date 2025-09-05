@@ -1,0 +1,27 @@
+{
+  "name": "toggl-backup",
+  "version": "1.0.0",
+  "main": "src/run.ts",
+  "scripts": {
+    "start": "bun src/exportThisMonth.ts",
+    "today": "bun src/exportToday.ts",
+    "this-month": "bun src/exportThisMonth.ts",
+    "previous-month": "bun src/exportPreviousMonth.ts",
+    "test-connection": "bun src/testConnection.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "date-fns": "^3.6.0",
+    "dotenv": "^17.2.1",
+    "toggl-track": "^0.8.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12"
+  }
+}

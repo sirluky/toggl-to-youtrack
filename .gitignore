@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+token.json
+credentials.json
+
+# YouTrack credentials (if any local files are created)
+youtrack-token.json
+
+# Output files
+output.csv
+output_today.csv
+output_this_month.csv
+output_previous_month.csv
+
+# TypeScript compiled files
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
