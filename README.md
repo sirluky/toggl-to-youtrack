@@ -22,7 +22,7 @@ npm install
 
 2. **Create environment file:**
 ```bash
-cp .env.template .env
+cp .env.example .env
 ```
 
 3. **Configure your environment variables in `.env`:**
